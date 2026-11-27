@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101d32">
+    <meta name="description" content="Explore property options with Shri Shyam Properties. Browse homes and plots, then send an enquiry about what you are looking for.">
+    <title>Shri Shyam Properties | Find a Place to Call Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" id="top">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="brand" href="#top" aria-label="Shri Shyam Properties home">
+                <span class="brand-mark" aria-hidden="true">S</span>
+                <span class="brand-name">SHRI SHYAM <span>PROPERTIES</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open navigation menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-links" id="primaryNav">
+                <li><a href="#top">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#properties">Properties</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-button">Get in touch <span aria-hidden="true">↗</span></a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="heroTitle">
+            <div class="hero-shade"></div>
+            <div class="hero-content reveal">
+                <p class="eyebrow"><span></span> A PLACE THAT FEELS LIKE YOURS</p>
+                <h1 id="heroTitle">Find a place<br>where life <em>feels home.</em></h1>
+                <p class="hero-description">Explore homes and plots, and take the next step towards a place that fits the way you want to live.</p>
+                <div class="hero-actions">
+                    <a href="#properties" class="button button-gold">Explore properties <span aria-hidden="true">→</span></a>
+                    <a href="#contact" class="button button-outline">Contact us</a>
+                </div>
+                <p class="hero-note">Thoughtful property discovery, made simpler.</p>
+            </div>
+            <a class="hero-scroll" href="#about"><span aria-hidden="true">↓</span> Scroll to discover</a>
+        </section>
+
+        <section class="about section-wrap" id="about" aria-labelledby="aboutTitle">
+            <div class="about-image reveal">
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1100&q=85" alt="Warm, sunlit living room with a comfortable modern interior" loading="lazy">
+                <div class="image-caption"><span class="caption-line"></span> A home is more than a place</div>
+            </div>
+            <div class="about-copy reveal">
+                <p class="eyebrow eyebrow-dark">ABOUT SHRI SHYAM PROPERTIES</p>
+                <h2 id="aboutTitle">A considered start to your <em>next chapter.</em></h2>
+                <p class="about-lead">Finding the right property starts with understanding what matters to you.</p>
+                <p>Shri Shyam Properties helps visitors explore residential homes and plots in one place. Browse the available examples, share what you are looking for, and use the enquiry form to start a conversation.</p>
+                <div class="about-features">
+                    <div class="feature-item"><span class="feature-icon" aria-hidden="true">01</span><div><h3>Explore with clarity</h3><p>Browse property types and details in a straightforward layout.</p></div></div>
+                    <div class="feature-item"><span class="feature-icon" aria-hidden="true">02</span><div><h3>Share your requirements</h3><p>Tell us what you are looking for using the enquiry form.</p></div></div>
+                    <div class="feature-item"><span class="feature-icon" aria-hidden="true">03</span><div><h3>Start at your own pace</h3><p>Review the listings and enquire when you are ready.</p></div></div>
+                </div>
+                <a class="text-link" href="#properties">Explore the collection <span aria-hidden="true">→</span></a>
+            </div>
+        </section>
+
+        <section class="properties section-wrap section-tint" id="properties" aria-labelledby="propertiesTitle">
+            <div class="section-heading reveal">
+                <p class="eyebrow eyebrow-dark">EXPLORE THE COLLECTION</p>
+                <h2 id="propertiesTitle">Find your <em>next place.</em></h2>
+                <p>Browse the property examples below, or search by title and location.</p>
+            </div>
+
+            <form class="property-search reveal" id="propertySearch" role="search">
+                <label class="search-field" for="searchLocation">
+                    <span aria-hidden="true">⌕</span>
+                    <input type="search" id="searchLocation" placeholder="Search by property or location" aria-label="Search by property name or location">
+                </label>
+                <label class="select-field" for="searchType">
+                    <span class="sr-only">Filter by property type</span>
+                    <select id="searchType">
+                        <option value="all">All property types</option>
+                        <option value="house">House</option>
+                        <option value="plot">Plot</option>
+                    </select>
+                </label>
+                <button class="button button-navy" type="submit">Search properties <span aria-hidden="true">→</span></button>
+            </form>
+            <p class="search-result" id="searchResult" role="status" aria-live="polite"></p>
+
+            <div class="property-container">
+                <article class="property-card reveal" data-type="house" data-location="location details available on enquiry">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=85" alt="Contemporary family home surrounded by greenery" loading="lazy">
+                        <span class="property-badge">Residential</span>
+                    </div>
+                    <div class="property-info">
+                        <p class="property-meta"><span>HOUSE</span><span>LOCATION ON ENQUIRY</span></p>
+                        <h3>Beautiful Family Home</h3>
+                        <p class="property-description">A welcoming home to explore for your family's next chapter.</p>
+                        <div class="property-bottom"><span class="property-price">Price on request</span><button class="view-details-btn" type="button">View details <span aria-hidden="true">↗</span></button></div>
+                    </div>
+                </article>
+
+                <article class="property-card reveal" data-type="house" data-location="location details available on enquiry">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85" alt="Modern luxury home with a landscaped outdoor area" loading="lazy">
+                        <span class="property-badge">House</span>
+                    </div>
+                    <div class="property-info">
+                        <p class="property-meta"><span>HOUSE</span><span>LOCATION ON ENQUIRY</span></p>
+                        <h3>Modern Luxury House</h3>
+                        <p class="property-description">A contemporary property example with elegant, open spaces.</p>
+                        <div class="property-bottom"><span class="property-price">Price on request</span><button class="view-details-btn" type="button">View details <span aria-hidden="true">↗</span></button></div>
+                    </div>
+                </article>
+
+                <article class="property-card reveal" data-type="plot" data-location="location details available on enquiry">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=85" alt="Open green land under a broad sky, used as an illustrative image for a residential plot" loading="lazy">
+                        <span class="property-badge">Plot</span>
+                    </div>
+                    <div class="property-info">
+                        <p class="property-meta"><span>RESIDENTIAL PLOT</span><span>LOCATION ON ENQUIRY</span></p>
+                        <h3>Residential Plot</h3>
+                        <p class="property-description">Explore a residential plot option for your future plans.</p>
+                        <div class="property-bottom"><span class="property-price">Price on request</span><button class="view-details-btn" type="button">View details <span aria-hidden="true">↗</span></button></div>
+                    </div>
+                </article>
+            </div>
+            <p class="listing-note">Property images are illustrative. Location and pricing details are available on enquiry.</p>
+        </section>
+
+        <section class="testimonials section-wrap" id="testimonials" aria-labelledby="testimonialsTitle">
+            <div class="section-heading reveal">
+                <p class="eyebrow eyebrow-dark">A NOTE ABOUT THIS PREVIEW</p>
+                <h2 id="testimonialsTitle">Customer stories, <em>with care.</em></h2>
+                <p>These are clearly marked placeholders for a future project presentation—not customer reviews.</p>
+            </div>
+            <div class="testimonial-container">
+                <article class="testimonial-card reveal">
+                    <span class="quote-mark" aria-hidden="true">“</span>
+                    <p>Verified customer feedback can be added here after it has been received and permission has been given to share it.</p>
+                    <div class="testimonial-author"><span class="author-avatar" aria-hidden="true">01</span><div><strong>Review placeholder</strong><span>Sample content · Not a customer review</span></div></div>
+                </article>
+                <article class="testimonial-card reveal">
+                    <span class="quote-mark" aria-hidden="true">“</span>
+                    <p>This space is reserved for an authentic customer experience. No customer quote or endorsement is presented here.</p>
+                    <div class="testimonial-author"><span class="author-avatar" aria-hidden="true">02</span><div><strong>Review placeholder</strong><span>Sample content · Not a customer review</span></div></div>
+                </article>
+                <article class="testimonial-card reveal">
+                    <span class="quote-mark" aria-hidden="true">“</span>
+                    <p>Add a real review here only when it accurately reflects the customer's words and they have agreed to its use.</p>
+                    <div class="testimonial-author"><span class="author-avatar" aria-hidden="true">03</span><div><strong>Review placeholder</strong><span>Sample content · Not a customer review</span></div></div>
+                </article>
+            </div>
+            <p class="testimonial-disclaimer">All testimonial cards on this page are placeholders for presentation purposes only.</p>
+        </section>
+
+        <section class="contact section-wrap" id="contact" aria-labelledby="contactTitle">
+            <div class="section-heading reveal">
+                <p class="eyebrow">LET'S START A CONVERSATION</p>
+                <h2 id="contactTitle">Tell us what <em>you have in mind.</em></h2>
+                <p>Share a few details about what you are looking for.</p>
+            </div>
+            <div class="contact-container">
+                <aside class="contact-info reveal">
+                    <div>
+                        <p class="eyebrow">SHRI SHYAM PROPERTIES</p>
+                        <h3>Your next step<br>starts <em>right here.</em></h3>
+                        <p>Use the enquiry form to share your requirements. This demo page does not send or store submissions.</p>
+                    </div>
+                    <div class="contact-detail"><span class="detail-icon" aria-hidden="true">⌂</span><div><h4>Property options</h4><p>Homes and residential plots</p></div></div>
+                    <div class="contact-detail"><span class="detail-icon" aria-hidden="true">✉</span><div><h4>Enquiries</h4><p>Tell us what you are looking for using the form.</p></div></div>
+                    <div class="contact-decoration" aria-hidden="true">S</div>
+                </aside>
+
+                <div class="contact-form-box reveal">
+                    <h3>Send an enquiry</h3>
+                    <p class="form-intro">Fields marked <span aria-hidden="true">*</span> are required.</p>
+                  <form id="enquiryForm" action="https://formspree.io/f/mnpdrrog" method="POST">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full name <span aria-hidden="true">*</span></label>
+                                <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" minlength="2" maxlength="80" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone number <span aria-hidden="true">*</span></label>
+                                <input type="tel" id="phone" name="phone" placeholder="Your phone number" autocomplete="tel" inputmode="tel" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="propertyType">Property interested in <span aria-hidden="true">*</span></label>
+                            <select id="propertyType" name="propertyType" required>
+                                <option value="">Select a property type</option>
+                                <option value="Residential plot">Residential plot</option>
+                                <option value="House">House</option>
+                                <option value="Flat">Flat</option>
+                                <option value="Commercial property">Commercial property</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your requirements</label>
+                            <textarea id="message" name="message" rows="4" maxlength="1000" placeholder="Share any details that may help"></textarea>
+                        </div>
+                        <button class="button button-gold submit-button" type="submit">Submit enquiry <span aria-hidden="true">→</span></button>
+                        <p class="form-disclaimer">Your enquiry will be sent securely.</p>
+                        <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a class="brand brand-light" href="#top" aria-label="Shri Shyam Properties home"><span class="brand-mark" aria-hidden="true">S</span><span class="brand-name">SHRI SHYAM <span>PROPERTIES</span></span></a>
+                <p>Explore homes and plots, and take the next step at your own pace.</p>
+            </div>
+            <div class="footer-nav"><h2>Explore</h2><a href="#top">Home</a><a href="#about">About us</a><a href="#properties">Properties</a><a href="#testimonials">Testimonials</a></div>
+            <div class="footer-nav"><h2>Get in touch</h2><a href="#contact">Send an enquiry</a><a href="#properties">Browse property options</a><p>Location and pricing details available on enquiry.</p></div>
+        </div>
+        <div class="footer-bottom"><p>© <span id="currentYear">2026</span> Shri Shyam Properties. All rights reserved.</p><a href="#top">Back to top ↑</a></div>
+    </footer>
+
+    <div id="propertyModal" class="property-modal" aria-hidden="true">
+        <section class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDescription">
+            <button id="closeModal" class="close-modal" type="button" aria-label="Close property details">×</button>
+            <p class="eyebrow eyebrow-dark">PROPERTY DETAILS</p>
+            <h2 id="modalTitle">Property details</h2>
+            <p id="modalDescription">Explore this property with Shri Shyam Properties. Contact us for more information, pricing and site visits.</p>
+            <dl class="modal-facts"><div><dt>Property type</dt><dd id="modalType"></dd></div><div><dt>Location</dt><dd>Details available on enquiry</dd></div><div><dt>Price</dt><dd>Price on request</dd></div></dl>
+            <a href="#contact" class="button button-navy modal-enquiry-btn">Enquire about this property <span aria-hidden="true">→</span></a>
+        </section>
+    </div>
+
+    <button id="backToTop" type="button" aria-label="Back to top">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>
